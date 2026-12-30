@@ -1,6 +1,6 @@
 # NFL Draft Combine
 
-A análise foi realizada utilizando a base retirada do spotify disponibilizada no www.kaggle.com.
+A análise foi realizada utilizando a base com os resultados do NFL Combine de 2000 a 2022, disponibilizada no www.kaggle.com.
 
 A motivação dessa análise é entender os fatores que envolve o nfl combine que antecede o draft com os principais jogadores do futebol americano universitário participam para poder mostrar sua habilidades atléticas e aumentarem suas chances de ser escolhidos pelos time profissionais. Vendo principalmente quais características foram crescendo ao longo dos anos, qual a correlação entre algumas variáveis para as posições dos jogadores, etc.
 
